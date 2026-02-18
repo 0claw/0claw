@@ -1,3 +1,4 @@
 # 0claw
 
-- A sharp claw with zero configuration and zero cost-零配置零成本的利爪
+- A sharp claw with zero configuration and zero cost and zero risk
+-零配置零成本零风险的利爪
