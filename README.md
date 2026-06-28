@@ -2,6 +2,9 @@
 
 - A sharp claw with zero configuration and zero cost and zero risk
 - 零配置零成本零风险的利爪
+- Native AI IDE
+- 原生AI集成开发环境
+- 用原生AI的方式组织开发
 
 ## 核心
 
@@ -12,26 +15,19 @@
 ### 零配置
 
 - 开箱即用
-  - 国内默认qwen cli供应，国际默认gemini cli供应。
+  - 零外部依赖，一键初始化。
   - 国内qq机器人通道，国际discord机器人。
 - 约定优于配置
   - 在不同业务场景下使用不同的约定，以适配不同的场景需求
-- web界面一键配置
+- 图形界面一键配置
   - 针对不同的业务场景，通过简单选择，使用不同的约定配置
   - 提供ui精细化微调配置，类似eclipse或visual studio的树状配置页面
   - 免除繁琐的类似openclaw的cli配置方式
 
 ### 零成本
 
-- 集成免费编程智能体cli认证模式，一键调用免费资源
-
-#### 零成本实现
-
-- 直接集成CLIProxyAPI，作为子服务进程
-  - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) star 10.9k
-
-- 集成Antigravity-Manager，并适配web ui
-  - [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) Star 23.6k
+- 集成免费模型，一键调用免费资源
+- 提供免费模型信息列表
 
 ### 零风险
 
